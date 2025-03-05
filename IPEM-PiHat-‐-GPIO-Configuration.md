@@ -24,9 +24,13 @@ The SPI bus taken from the Pi-Header is shared with onboard devices.
 * MOSI GP10 (Pin 19)
 * MISO GP9 (Pin 21)
 * SCLK GP11 (Pin 23)
-* CS0 GP8 (Pin 24)
-* CS1 GP7 (Pin 26)
+* /CS0 GP8 (Pin 24)
+* /CS1 GP7 (Pin 26)
 
 ### Devices
 * ATM90E36 Energy Monitor (MOSI, MISO, SCLK)
- * CS 
+* ATM90E36 Energy Monitor (/CS can be configured to either)
+ * /CS1
+ * PCA9671 P11
+
+
