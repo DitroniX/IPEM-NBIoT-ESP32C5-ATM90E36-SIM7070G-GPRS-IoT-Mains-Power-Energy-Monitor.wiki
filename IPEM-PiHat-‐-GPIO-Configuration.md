@@ -2,11 +2,11 @@ The IPEM PiHat makes use of a number of different GPIO's, both from the ESP32-C6
 
 ## I2C
 
-The I2C taken from the Pi-Header is shared with onboard devices.
+The I2C bus taken from the Pi-Header is shared with onboard devices.
 
 ### Pi-Header
-* SDA Pin 3 (ESP32-C6 GP22)
-* SCL Pin 5 (ESP32-C6 GP23)
+* SDA GP02 (Pin 3)
+* SCL GP03 (Pin 5)
 
 ### Devices
 * DS3231 RTC (Address 0x68)
@@ -16,4 +16,17 @@ The I2C taken from the Pi-Header is shared with onboard devices.
 * 24C64 EEPROM (Address 0x55)
 * PCA9671 GPIO Expander ([Addresses](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/PCA9671-Addressing))
 
+## SPI
 
+The SPI bus taken from the Pi-Header is shared with onboard devices.
+
+### Pi-Header
+* MOSI GP10 (Pin 19)
+* MISO GP9 (Pin 21)
+* SCLK GP11 (Pin 23)
+* CS0 GP8 (Pin 24)
+* CS1 GP7 (Pin 26)
+
+### Devices
+* ATM90E36 Energy Monitor (MOSI, MISO, SCLK)
+ * CS 
