@@ -1,4 +1,4 @@
-The **IPEM NB-IoT** ESP32-C5 | LoRa | IoT Mains Power Energy Monitor, has been designed to be flexible and whilst providing Energy Monitoring functionality, it also has other options for experimenting.
+The **IPEM NB-IoT** ESP32-C5 | NB-IOT | GPRS | IoT Mains Power Energy Monitor, has been designed to be flexible and whilst providing Energy Monitoring functionality, it also has other options for experimenting.
 
 ## AC Voltage Inputs
 
