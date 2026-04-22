@@ -12,6 +12,8 @@ Other terms used for NB-IoT are: Low Power Wide Area (LPWA), LTE Cat-NB1/Cat-NB2
 
 Special radio devices are available NB-IoT and integration.  **IPEM NB-IoT** uses the SIM7070G, due to a compact, low-power, global multi-band cellular module supporting NB-IoT, Cat-M (LTE-M), and GPRS (2G) technologies.
 
+![SIM7070G](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/SIM7070G.png)
+
 An additional feature of the SIM7070G, is its integrated GNSS (GPS, GLONASS, Galileo and BeiDou) positioning.  Whist this satellite navigation is built-in, the use is optional, depending on the requirements.
 
 The SIM7070G is also compatible with earlier SIM7000 and SIM800F modules, so providing good software library support.
