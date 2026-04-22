@@ -1,4 +1,4 @@
-Welcome to **IPEM NB-IoT** | ESP32C5 ATM90E36 SIM7000G GPRS IoT Mains Power Energy Monitor wiki!
+Welcome to **IPEM NB-IoT** | ESP32C5 ATM90E36 SIM7070G GPRS IoT Mains Power Energy Monitor wiki!
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
