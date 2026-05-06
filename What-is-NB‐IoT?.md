@@ -2,6 +2,8 @@ NB-IoT, Narrowband Internet of Things, is essentially a radio technology for IoT
 
 Using LPWA, which is a Low Power Wide Area cellular technology standard (3GPP), data can be connected from low power devices, using small data transmissions over long distances.
 
+![LTE-M NB-IoT ](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/LTE-M%20NB-IoT%20Logo.png)
+
 The system operates on existing LTE mobile phone networks, so providing deep indoor, underground and long-distance coverage.  This meaning NB-IoT is ideal for smart devices such as utility service metering, industrial & agriculture, logistics, environmental monitoring and asset tracking.
 
 Unlike LTE, NB-IoT is optimized for lower power but higher penetration, with secure and reliable connectivity.
