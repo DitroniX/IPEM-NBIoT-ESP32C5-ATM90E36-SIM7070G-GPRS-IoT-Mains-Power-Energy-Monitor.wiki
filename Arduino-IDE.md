@@ -8,7 +8,7 @@ The Arduino IDE does not auto detect the connected board but easily allows you t
 
 ### COM Serial Port Monitor
 
-_NB. A super Windows utility can be found [here](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/COM-Serial-Port-Monitor), which will automatically monitor the com serial port(s) and display any changes._
+_NB. A super Windows utility can be found [here](https://ditronix.github.io/projects/ipem-nb-iot/COM-Serial-Port-Monitor.html), which will automatically monitor the com serial port(s) and display any changes._
 
 ### Powering the Board
 

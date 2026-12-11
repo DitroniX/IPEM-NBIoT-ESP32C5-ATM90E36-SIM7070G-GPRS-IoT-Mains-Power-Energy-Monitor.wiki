@@ -7,6 +7,6 @@ The purpose of extracting the power energy data within Solar Inverter installati
 All this data is far more extended information than the basic electric meter functionality, allowing for smart IoT systems and greater efficient use of our own energy. It may sound complicated but it does not need to be and all depends on your setup, use-case and what you want to achieve.
 
 Other reading
-[AC Current Monitoring](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power-Monitoring)
+[AC Current Monitoring](https://ditronix.github.io/projects/ipem-plus/AC-Current-and-Power-Monitoring.html)
 
-[AC Voltage Monitoring](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/AC-Mains-Voltage-Sense-Input)
+[AC Voltage Monitoring](https://ditronix.github.io/projects/ipem-plus/AC-Mains-Voltage-Sense-Input.html)
