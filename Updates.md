@@ -4,11 +4,13 @@
 
 ## Latest updates
 
+- **14 December 2026 · Wiki pages reorganised.** On the Docs site, Wiki Home comes first and the other guides are listed alphabetically. Project updates now have their own page.
+
 -   26-06-30 - Boards in final test prior to going to production, early September.
 
--   26-06-06 - Boards in Proto Production.  Estimated availability end of June.  Delayed to due to final test and IPEM S3-AI.
-
 ## Repository update history
+
+-   26-06-06 - Boards in Proto Production.  Estimated availability end of June.  Delayed to due to final test and IPEM S3-AI.
 
 -   26-05-30 - The IPEM NB-IoT proto manufacture will be early June. Full production hopefully late June.
 
