@@ -1,0 +1,48 @@
+# Board devices and functions
+
+This is the canonical device reference for **IPEM NB-IoT**. It explains what the main devices do and how firmware communicates with them. Code READMEs link here rather than maintaining another copy of the inventory.
+
+## Hardware source and revision
+
+Latest local schematic reviewed: **IPEM NB-IoT Proto 1 1.2606.101 Schematic.pdf** (3 sheets).
+
+The fitted components, selected jumpers, and board revision determine the available functions. Optional expansion devices are not automatically fitted.
+
+## Devices and firmware interfaces
+
+| Device or circuit | Purpose | How to communicate with it |
+| --- | --- | --- |
+| ESP32-C5 | Runs the application and provides the board GPIO and wireless interfaces. | ESP32-C5 framework; peripheral GPIO, I2C, SPI, and UART APIs |
+| ATM90E36A | Measures phase voltage, phase and neutral current, power, energy, and related metering quantities. | SPI register access through the project meter driver |
+| ADS1115 | Four-channel, 16-bit ADC for the connected analogue sensor and divider circuits. | I2C; ADS1115 driver or explicit register access; scaling is board-specific |
+| TMP102 | Measures temperature at the PCB sensor location and provides an alert output. | I2C; TMP102 driver or register access |
+| 24C64-family EEPROM | Stores application parameters or other persistent data. | I2C with a 16-bit memory address; EEPROM driver or register transactions |
+| RS-485 transceiver | Connects the MCU serial interface to the differential RS-485 bus. Modbus and DMX are application protocols, not functions implemented by the transceiver alone. | UART plus transmit/receive direction GPIO; protocol code when required |
+| USB-to-UART bridge | Provides a host serial connection for flashing and console output. | USB host driver and MCU UART; no separate board application library is normally required |
+| WS2812B status LED | Provides an addressable RGB status indication. | LED data GPIO; use the LED driver selected by the example |
+| PC817C optocoupler output | Provides the optocoupled output circuit shown in the schematic. Shared terminal and jumper functions depend on the board. | GPIO/PWM; see the board pin and jumper documentation |
+| SIM7070G modem | Provides cellular communication and the module GNSS functions used by the application. | UART AT commands; modem stack and network configuration selected by the firmware |
+
+## Interface and component references
+
+See the project Wiki home for the board connection and layout illustrations.
+
+## Firmware and libraries
+
+A board device does not require the same external library in every example. The project source and build configuration determine whether it uses a third-party library, a bundled driver, or framework register access. Power-supply, protection, and simple switching circuitry do not each need a software library.
+
+Start with the [code README](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Code/README.md). Arduino sketches identify their drivers through their includes and local setup instructions. PlatformIO dependency declarations are listed below without implying that every declared library is exercised by every test.
+
+### FliX Lite Development Code for IPEM NB-IoT
+
+[Build configuration](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Code/PlatformIO/FliX%20Lite%20Development%20Code%20for%20IPEM%20NB-IoT/platformio.ini) · [Project README](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Code/PlatformIO/FliX%20Lite%20Development%20Code%20for%20IPEM%20NB-IoT/README.md)
+
+- `gyverlibs/GyverOLED@^1.6.1`
+- `adafruit/Adafruit NeoPixel @ ^1.15.5`
+
+<details>
+<summary>Power, sleep, and current information</summary>
+
+This section can be extended with source-backed operating modes, software power controls, and measured current. Record the supply voltage, device mode, and evidence for every figure. Chip sleep capability is different from the power behaviour of the assembled board. Datasheet values must remain separate from whole-board measurements. No unverified consumption or system sleep figures are asserted here.
+
+</details>
