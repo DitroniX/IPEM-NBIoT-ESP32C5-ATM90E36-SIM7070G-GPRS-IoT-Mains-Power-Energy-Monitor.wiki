@@ -2,7 +2,7 @@ A few Non-intrusive load monitoring (NILM), studies have been completed and cont
 
 Non-intrusive load monitoring, using high-frequency measurements and machine learning, provides a fascinating insight to energy disaggregation.
 
-An example of a recent detailed study can be found [here](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/tree/main/Datasheets%20and%20Information/Non_intrusive_load_monitoring_using_high_frequency_measurements_and_machine_learning.pdf)
+An example of a recent detailed study can be found [here](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/tree/main/Documents/Guides/Non_intrusive_load_monitoring_using_high_frequency_measurements_and_machine_learning.pdf)
 
 _In this, Non-intrusive load monitoring can be considered as a knapsack or blind source separation problem, complicated by numerous possible combinations of devices that reconstruct total power._
 

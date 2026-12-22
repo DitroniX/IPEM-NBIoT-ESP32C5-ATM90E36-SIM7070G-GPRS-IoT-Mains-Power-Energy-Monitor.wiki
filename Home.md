@@ -8,7 +8,7 @@ Welcome to **IPEM NB-IoT** | ESP32C5 ATM90E36 SIM7070G GPRS IoT Mains Power Ener
 
 Pre-Release Information
 
-![IPEM NB-IoT Preview](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20NBIoT-%20Overview.png)
+![IPEM NB-IoT Preview](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20NBIoT-%20Overview.png)
 
 ## Related board reference
 
