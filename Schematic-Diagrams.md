@@ -13,11 +13,6 @@ Open a diagram in a new tab. The browser fits it to the window; click the image 
 <!-- board-diagram:end -->
 
 
-## Schematic PDF downloads
+## Schematic availability
 
-The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
-
-| Board revision | Colour PDF | BK (black) PDF |
-| --- | --- | --- |
-| Prototype 1 — 1.2606.101 | [Colour](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Schematics/IPEM%20NB-IoT%20Proto%201%201.2606.101%20Schematic.pdf) | Not supplied |
-
+No schematic PDF is currently published for this project. The prototype schematic has been withdrawn. Use the graphical board overview above for the high-level device and interface reference.

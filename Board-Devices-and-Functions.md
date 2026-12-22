@@ -16,7 +16,7 @@ This is the canonical device reference for **IPEM NB-IoT**. It explains what the
 
 ## Hardware source and revision
 
-Latest local schematic reviewed: **IPEM NB-IoT Proto 1 1.2606.101 Schematic.pdf** (3 sheets).
+This functional overview covers board revision **1.2606.101**. A detailed schematic PDF is not currently published.
 
 The fitted components, selected jumpers, and board revision determine the available functions. Optional expansion devices are not automatically fitted.
 
