@@ -5,9 +5,9 @@
 
 [Board devices and interfaces diagram](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
 
-<a href="https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/ipem-nb-iot-Board-Devices-and-Interfaces-1.2606.101-r2.pdf?v=375dd81c8a3c2cd8" target="_blank" rel="noopener noreferrer">Printable PDF — IPEM NB-IoT — A3 landscape</a>
+<a href="https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/ipem-nb-iot-Board-Devices-and-Interfaces-1.2606.101-r2.pdf?v=1c53ea02c5c110a3" target="_blank" rel="noopener noreferrer">Printable PDF — IPEM NB-IoT — A3 landscape</a>
 
-<a href="https://raw.githubusercontent.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/main/Documents/Diagrams/ipem-nb-iot-Board-Devices-and-Interfaces-1.2606.101-r2.png?v=2fba137f28b29214" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/main/Documents/Diagrams/ipem-nb-iot-Board-Devices-and-Interfaces-1.2606.101-r2.png?v=2fba137f28b29214" alt="IPEM NB-IoT board devices and interfaces diagram" /></a>
+<a href="https://raw.githubusercontent.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/main/Documents/Diagrams/ipem-nb-iot-Board-Devices-and-Interfaces-1.2606.101-r2.png?v=f7635171d51bc607" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/main/Documents/Diagrams/ipem-nb-iot-Board-Devices-and-Interfaces-1.2606.101-r2.png?v=f7635171d51bc607" alt="IPEM NB-IoT board devices and interfaces diagram" /></a>
 
 Open a diagram in a new tab. The browser fits it to the window; click the image there to zoom to 100%. The diagram page also provides vector artwork and the device and interface overview.
 <!-- board-diagram:end -->
