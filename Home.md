@@ -1,5 +1,8 @@
 # IPEM NB-IoT
 
+[DMA and waveform data](https://docs.ditronix.net/projects/ipem-nb-iot/DMA-Overview) — E32/E36 differences, board control options, S3 examples, code, tools and measured results.
+
+
 <!-- ditronix-project-overview -->
 IPEM NB-IoT combines ESP32-C5 and ATM90E36 energy monitoring with a SIM7070G cellular modem for installations needing remote connectivity.
 <!-- /ditronix-project-overview -->
@@ -36,3 +39,5 @@ Pre-Release Information
 
 
 [Graphical board diagram and printable PDF](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Interfaces-Diagram) · [Schematic diagrams](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/Schematic-Diagrams)
+
+DitroniX.net
